@@ -76,18 +76,19 @@ int main()
 {
     Node *head=NULL;
     Node *tail=NULL;
-    Node *node1=new Node(12);
+    // Node *node1= new Node(12);
+    Node node1(12);
     Node *node2= new Node(15);
     Node *node3= new Node(78);
     Node *node4= new Node(55);
     Node *node5= new Node(45);
-    node1->next=node2;
+    node1.next=node2;
     node2->next=node3;
     node3->next=node4;
     node4->next=node5;
     tail=node5;
     //node5->next=NULL;
-    head=node1;
+    head=&node1;
     print(head);
     cout<<endl<<"Inserting at head"<<endl;
     insertathead(head,88);
